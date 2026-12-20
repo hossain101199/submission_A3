@@ -4,11 +4,11 @@ EventHive is an event booking system. Organizers create events, and users book t
 
 This repository contains the database design (ERD) and four PostgreSQL report queries.
 
-| File                               | Contents                                                   |
-| ---------------------------------- | ---------------------------------------------------------- |
+| File                               | Contents                                               |
+| ---------------------------------- | ------------------------------------------------------ |
 | [`queries.sql`](queries.sql)       | Four SQL queries, labeled `-- Query 1` to `-- Query 4` |
 | [`erd.drawio.svg`](erd.drawio.svg) | ERD as an image                                        |
-| [`erd.drawio`](erd.drawio)         | Diagrams source                                    |
+| [`erd.drawio`](erd.drawio)         | Diagrams source                                        |
 
 ## ERD
 
@@ -42,3 +42,7 @@ All three tables have an `id` primary key and `created_at` / `updated_at` timest
 2. **Events with no booking history:** events that have never been booked (`NOT EXISTS`).
 3. **Available tech events:** tech events with free seats starting on or after 1 February 2027, 09:00 Dhaka time (`WHERE`, `AND`, `ORDER BY`).
 4. **Ticket sales and revenue:** events with more than two confirmed bookings, with tickets sold and revenue (`WHERE`, `GROUP BY`, `HAVING`, `COUNT`, `SUM`).
+
+## Viva Video
+
+[Viva video on Google Drive](https://drive.google.com/file/d/1pfyNXc9B_jK6FSnoNgfbgzkVqcPy73Rp/view?usp=sharing): one video answering all four questions (primary keys, foreign keys, WHERE vs HAVING, INNER JOIN vs LEFT JOIN).
